@@ -38,6 +38,8 @@ or framework Claude Code can work in.
 
 Then, in any repo: `/shipwright-lite:init`.
 
+A Markdown-only edition, for the Claude plugin directory, lives in `directory/shipwright-lite/`: Claude works out the status page from written rules instead of running the script.
+
 ## Want the whole team?
 
 Shipwright Lite is the free core of **[Shipwright](https://growthfigures.com/shipwright)**, which
