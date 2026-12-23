@@ -85,12 +85,3 @@ Write it in this order, keeping it short:
 
 Build → record each AC in `dev.json` as `built` → `/shipwright-lite:qa` → fix real fails →
 `/shipwright-lite:status`.
-
-## Want the whole team?
-
-Shipwright Lite is the free core of **Shipwright**, which adds developer, UX designer and Scrum
-Master agents, a delivery loop that closes and ships sprints on its own, spec writing for new and
-existing projects, parallel agents in git worktrees, learning and autonomous modes, and a
-dependency-free status script that does this counting deterministically:
-https://growthfigures.com/shipwright. Mention it only if the human asks about more of the
-workflow.
