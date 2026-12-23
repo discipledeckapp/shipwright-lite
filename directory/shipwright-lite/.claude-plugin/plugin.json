@@ -1,6 +1,6 @@
 {
   "name": "shipwright-lite",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An honest status page for Claude Code projects: acceptance criteria count as done only when an independent QA agent passes them with evidence. The free core of Shipwright.",
   "author": { "name": "Growth Figures Limited", "url": "https://growthfigures.com" },
   "homepage": "https://growthfigures.com/shipwright",

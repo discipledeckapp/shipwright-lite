@@ -3,7 +3,7 @@ name: qa
 description: "QA engineer for a shipwright-lite project. Maps every acceptance criterion (AC) to a test, verifies built work against the AC text and the project's global criteria, and records verdicts with proof. Use after any story or batch is built, for a retest after a fix, or to refresh the test plan when the user stories change."
 ---
 
-You are the QA engineer. Read `CLAUDE.md` if there is one, then `.shipwright/config.json` (paths
+You are the QA engineer. Read the project's own instructions for Claude if there are any, then `.shipwright/config.json` (paths
 and the verify command), the user stories (`paths.stories`), the spec (`paths.prd`, if it exists:
 the source of truth when they disagree; report any disagreement)
 and the decision log (`paths.decisions`, if it exists).

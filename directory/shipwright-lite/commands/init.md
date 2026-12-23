@@ -5,7 +5,7 @@ argument-hint: "[project name]"
 
 # Init
 
-Arguments: $ARGUMENTS (the project name; default: the repo folder name)
+Project name: the one given with the command (default: the repo folder name).
 
 1. If `.shipwright/config.json` already exists, stop and say so. Never overwrite existing files.
 2. Create these files, skipping any that already exist:
@@ -28,7 +28,7 @@ Arguments: $ARGUMENTS (the project name; default: the repo folder name)
        "qaReports": "docs/qa/reports",
        "qaTests": "tests/qa"
      },
-     "commands": { "verify": "npm test" },
+     "commands": { "verify": "<the project's test command>" },
      "humanOwnedPaths": []
    }
    ```

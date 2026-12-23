@@ -19,21 +19,12 @@ This edition is plain Markdown: Claude works out the status page by following th
 [the repository](https://github.com/discipledeckapp/shipwright-lite) does the counting with a
 dependency-free Node script instead.
 
-## Install
-
-Once it is listed, find it in the Claude plugin directory, or install the script edition from GitHub:
-
-```
-/plugin marketplace add discipledeckapp/shipwright-lite
-/plugin install shipwright-lite@shipwright-lite
-```
-
 ## Want the whole team?
 
 Shipwright Lite is the free core of **[Shipwright](https://growthfigures.com/shipwright)**, which
 adds developer, UX designer and Scrum Master agents, a delivery loop that closes and ships sprints
-on its own, kickoff for new and existing projects, parallel agents in git worktrees, and learning
-and autonomous modes. From $5.
+on its own, kickoff for new and existing projects, parallel agents in separate worktrees, and learning
+and autonomous modes, from five US dollars.
 
 ## Licence
 

@@ -5,7 +5,7 @@ argument-hint: "[story ids, or fails, or built]"
 
 # QA
 
-Arguments: $ARGUMENTS (default: every AC that is built but not passed, plus open fails)
+Scope: the story ids, `fails` or `built` given with the command (default: every AC that is built but not passed, plus open fails)
 
 1. Work out each AC's state as the `honest-status` skill describes, and list the ACs in scope.
 2. Check nobody else is already running QA here (uncommitted changes under the QA paths, running
