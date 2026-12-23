@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+test/fixture/docs/STATUS.md
+test/fixture/docs/status/backlog.json
+test/fixture/.shipwright/last-snapshot.json
+dist/

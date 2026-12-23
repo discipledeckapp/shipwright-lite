@@ -1,0 +1,21 @@
+{
+  "project": "Project name",
+  "owner": { "name": "the owner" },
+  "timezone": "UTC",
+  "paths": {
+    "prd": "docs/PRD.md",
+    "stories": "docs/USER_STORIES.md",
+    "decisions": "docs/DECISIONS.md",
+    "status": "docs/STATUS.md",
+    "backlog": "docs/status/backlog.json",
+    "dev": "docs/status/dev.json",
+    "sprints": "docs/status/sprints.json",
+    "verdicts": "docs/qa/verdicts.json",
+    "testPlan": "docs/qa/TEST_PLAN.md",
+    "qaReports": "docs/qa/reports",
+    "qaTests": "tests/qa",
+    "snapshot": ".shipwright/last-snapshot.json"
+  },
+  "commands": { "verify": "npm test" },
+  "humanOwnedPaths": []
+}

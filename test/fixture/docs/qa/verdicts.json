@@ -1,0 +1,1 @@
+{ "E1-1.1": { "verdict": "pass", "date": "2026-12-23", "evidence": ["t::a"] }, "E1-1.2": { "verdict": "fail", "severity": "should_fix", "note": "Email arrives after 3 minutes", "repro": "t::b" } }

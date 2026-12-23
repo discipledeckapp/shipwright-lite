@@ -1,0 +1,2 @@
+{ "sprints": [ { "name": "Sprint 1", "goal": "Accounts", "start": "2026-12-21", "end": "2026-12-27", "current": true, "stories": ["E1-1"], "carried_acs": ["E2-1.1"] } ],
+  "human_actions": [ { "action": "Get payment provider keys", "due": "Now", "why": "Blocks E2-1.1", "status": "blocked" }, { "action": "Old", "status": "done" } ] }

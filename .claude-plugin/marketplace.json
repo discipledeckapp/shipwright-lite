@@ -1,0 +1,8 @@
+{
+  "name": "shipwright-lite",
+  "description": "Shipwright Lite by Growth Figures: an honest status page where done means QA passed.",
+  "owner": { "name": "Growth Figures Limited", "url": "https://growthfigures.com" },
+  "plugins": [
+    { "name": "shipwright-lite", "source": "./", "description": "Honest status page and a QA agent that passes acceptance criteria only with evidence." }
+  ]
+}
